@@ -45,10 +45,10 @@ services:
       - key: OPENAI_API_KEY
         sync: false
       - key: OPENAI_BASE_URL
-        sync: false
+        value: https://api.groq.com/openai/v1
       - key: OPENAI_MODEL
-        sync: false
+        value: openai/gpt-oss-120b
       - key: ADMIN_EMAIL
-        sync: false
+        value: admin@orbita.local
       - key: ADMIN_PASSWORD
         sync: false

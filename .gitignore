@@ -25,3 +25,7 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Documentación generada (contiene datos de infraestructura)
+/Documentacion-Orbita.pdf
+/Documentacion-Orbita.docx

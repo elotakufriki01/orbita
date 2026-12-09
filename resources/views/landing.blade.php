@@ -3,13 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Parcheapp — tu guía inteligente para armar el parche perfecto.">
-    <title>Parcheapp — Tu guía inteligente</title>
+    <meta name="description" content="Órbita — tu guía inteligente para armar el parche perfecto.">
+    <title>Órbita — Tu guía inteligente</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body>
+    <header class="landing-mobile-top" aria-label="Navegación principal">
+        <div class="landing-mobile-header">
+            <a href="{{ route('landing') }}" class="landing-mobile-brand" aria-label="Inicio">
+                <img src="/assets/figma/landing-astronauta.svg" alt="" class="landing-mobile-brand-mascot">
+                <img src="/assets/figma/imgProyectoNuevo31.png" alt="Órbita" class="landing-mobile-brand-logo">
+            </a>
+            <a href="{{ route('mapa') }}" class="landing-mobile-cta">
+                <img src="/assets/figma/imgIcon11.svg" alt="" aria-hidden="true">
+                <span>Ver Mapa</span>
+            </a>
+        </div>
+        <nav class="landing-mobile-nav" aria-label="Secciones">
+            <span class="landing-mobile-nav-link" data-scroll="que-ofrecemos" role="button" tabindex="0">¿Qué ofrecemos?</span>
+            <span class="landing-mobile-nav-link" data-scroll="quienes-somos" role="button" tabindex="0">¿Quiénes somos?</span>
+            <span class="landing-mobile-nav-link" data-scroll="descargas" role="button" tabindex="0">Descargas</span>
+        </nav>
+    </header>
     <div class="figma-viewport">
-        <div class="figma-scale"><div class="bg-[#080e1b] relative size-full figma-canvas" data-node-id="84:446" data-name="Landing Page">
+        <div class="figma-scale">
+    <div class="bg-[#080e1b] relative size-full figma-canvas" data-node-id="84:446" data-name="Landing Page">
       <div class="absolute bg-[#080e1b] h-[1323px] left-0 right-0 top-[1827px]" data-node-id="84:447" data-name="Main - MAIN">
         <div class="absolute bg-[#080e1b] h-[254px] left-0 right-0 top-[545px]" data-node-id="84:521" data-name="Section - SECTION 4: LA EXPERIENCIA PARCHEAPP (Paso a Paso Interactivo)"></div>
         <div class="absolute flex h-[2px] items-center justify-center left-[17px] top-[489px] w-[1405px]" data-node-id="132:55">
@@ -28,7 +47,7 @@
           <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[29px] justify-center leading-[0] left-[173px] text-[24px] text-white top-[460.5px] tracking-[0.55px] uppercase w-[303px]" data-node-id="132:69">
             <p class="leading-[14px]">escanea para android</p>
           </div>
-          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[226px] justify-center leading-[0] left-[calc(50%+109px)] text-[24px] text-white top-[271px] tracking-[0.55px] uppercase w-[431px] whitespace-pre-wrap" data-node-id="134:70" style="font-variation-settings: 'opsz' 14">
+          <div class="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[226px] justify-center leading-[0] left-[calc(50%+324.5px)] text-[24px] text-center text-white top-[271px] tracking-[0.55px] uppercase w-[431px] whitespace-pre-wrap" data-node-id="134:70" style="font-variation-settings: 'opsz' 14">
             <p class="leading-[14px] mb-0">¡Escanea este código</p>
             <p class="leading-[14px] mb-0">​</p>
             <p class="leading-[14px] mb-0"> QR con la cámara de</p>
@@ -41,9 +60,7 @@
             <p class="leading-[14px] mb-0">​</p>
             <p class="leading-[14px] mb-0"> instante en Android</p>
             <p class="leading-[14px] mb-0">​</p>
-            <p class="leading-[14px] mb-0"> (Google Play) o iOS</p>
-            <p class="leading-[14px] mb-0">​</p>
-            <p class="leading-[14px]"> (App Store)!</p>
+            <p class="leading-[14px]"> (Google Play)</p>
           </div>
           <div class="absolute bg-[#080e1b] border border-[rgba(255,185,95,0.2)] border-solid h-[40px] left-[524px] right-[524px] rounded-[9999px] top-[27px]" data-node-id="132:59" data-name="Background+Border">
             <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[30px] justify-center leading-[0] left-[57px] text-[#ffb95f] text-[24px] top-[19px] tracking-[0.55px] uppercase w-[156px]" data-node-id="132:61">
@@ -57,16 +74,13 @@
           <div class="-translate-y-1/2 absolute flex flex-col h-[16px] justify-center left-0 text-[#e3bdc5] top-[calc(50%+12px)] w-[308.07px]" data-node-id="84:631" style="font-variation-settings: 'opsz' 14">
             <p class="leading-[16px]">© 2026 ÓRBITA. Todos los derechos reservados.</p>
           </div>
-          <div class="-translate-y-1/2 absolute flex flex-col h-[16px] justify-center right-0 text-[rgba(227,189,197,0.8)] text-right top-[calc(50%+12px)] w-[269.935px]" data-node-id="84:632" style="font-variation-settings: 'opsz' 14">
+          <div class="-translate-y-1/2 absolute flex flex-col h-[16px] justify-center right-0 text-[rgba(227,189,197,0.8)] text-right top-[calc(50%+12px)] w-[269.935px] whitespace-nowrap" data-node-id="84:632" style="font-variation-settings: 'opsz' 14">
             <p class="leading-[16px]">Santiago de Cali • Capital Mundial de la Salsa</p>
           </div>
         </div>
         <div class="absolute bg-[rgba(255,255,255,0)] h-[260px] left-[68px] overflow-clip top-[-1px] w-[1305px]" data-node-id="139:193">
           <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] left-[13px] not-italic text-[#8b949e] text-[14.4px] top-[138px] w-[320px]" data-node-id="136:145">
-            <p class="leading-[23px] mb-0">Tu guía inteligente para armar el parche perfecto</p>
-            <p class="leading-[23px] mb-0">en Santiago de Cali. Conectamos la cultura local,</p>
-            <p class="leading-[23px] mb-0">la rumba y la gastronomía en tiempo real con</p>
-            <p class="leading-[23px]">ParcheBot AI.</p>
+            <p class="leading-[23px]">Tu guía inteligente para armar el parche perfecto en Santiago de Cali. Conectamos la cultura local, la rumba y la gastronomía en tiempo real con Orbitito.</p>
           </div>
           <div class="absolute h-[25px] left-[13px] top-[29px] w-[127px]" data-node-id="139:190" data-name="Proyecto nuevo (3) 1">
             <img alt="" class="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/assets/figma/imgProyectoNuevo31.png" />
@@ -90,14 +104,14 @@
             </div>
             <div class="content-stretch flex flex-col items-start pb-[2px] pt-[3px] relative shrink-0 w-full nav-link" data-scroll="descargas" role="button" tabindex="0" data-node-id="136:161" data-name="Item">
               <div class="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#8b949e] text-[14.1px] w-full" data-node-id="136:162">
-                <p class="leading-[normal]">Descargas (iOS &amp; Android)</p>
+                <p class="leading-[normal]">Descargas (iOS & Android)</p>
               </div>
             </div>
-            <div class="content-stretch flex flex-col items-start pb-[2px] pt-[3px] relative shrink-0 w-full" data-node-id="136:163" data-name="Item">
+            <a href="{{ route('mapa') }}" class="content-stretch flex flex-col items-start pb-[2px] pt-[3px] relative shrink-0 w-full nav-link" data-node-id="136:163" data-name="Item">
               <div class="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-medium justify-center leading-[0] not-italic relative shrink-0 text-[#00e5ff] text-[14.1px] w-full" data-node-id="136:164">
                 <p class="leading-[normal]">📍 Ver Mapa en Vivo</p>
               </div>
-            </div>
+            </a>
           </div>
           <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Inter:Bold'] font-bold justify-center leading-[0] left-[795px] not-italic text-[15.2px] text-white top-[46px] tracking-[0.304px] w-[128px]" data-node-id="136:167">
             <p class="leading-[normal]">Parches en Cali</p>
@@ -105,12 +119,12 @@
           <div class="absolute content-stretch flex flex-col gap-[12px] items-start left-[795px] right-[306px] top-[67px]" data-node-id="136:168" data-name="List">
             <div class="content-stretch flex flex-col items-start pb-[2px] pt-[3px] relative shrink-0 w-full" data-node-id="136:169" data-name="Item">
               <div class="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#8b949e] text-[14.1px] w-full" data-node-id="136:170">
-                <p class="leading-[normal]">Salsa &amp; Cultura Local</p>
+                <p class="leading-[normal]">Salsa & Cultura Local</p>
               </div>
             </div>
             <div class="content-stretch flex flex-col items-start pb-[2px] pt-[3px] relative shrink-0 w-full" data-node-id="136:171" data-name="Item">
               <div class="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#8b949e] text-[14.1px] w-full" data-node-id="136:172">
-                <p class="leading-[normal]">Rooftops &amp; Bares</p>
+                <p class="leading-[normal]">Rooftops & Bares</p>
               </div>
             </div>
             <div class="content-stretch flex flex-col items-start pb-[2px] pt-[3px] relative shrink-0 w-full" data-node-id="136:173" data-name="Item">
@@ -120,7 +134,7 @@
             </div>
             <div class="content-stretch flex flex-col items-start pb-[2px] pt-[3px] relative shrink-0 w-full" data-node-id="136:175" data-name="Item">
               <div class="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#8b949e] text-[14.1px] w-full" data-node-id="136:176">
-                <p class="leading-[normal]">Eventos &amp; Conciertos</p>
+                <p class="leading-[normal]">Eventos & Conciertos</p>
               </div>
             </div>
           </div>
@@ -141,13 +155,13 @@
           </div>
         </div>
       </div>
-      <div class="absolute border-[rgba(36,42,56,0.3)] border-solid border-t h-[544.75px] left-0 right-0 top-[1695px]" id="quienes-somos" data-node-id="84:487" data-name="Section - SECTION 3: QUIÉNES SOMOS &amp; COMUNIDAD">
-        <div class="absolute h-[463.75px] left-[622px] overflow-clip right-[32px] top-[40px]" data-node-id="84:488" data-name="Text Content &amp; Mission Pillars">
+      <div class="absolute border-[rgba(36,42,56,0.3)] border-solid border-t h-[544.75px] left-0 right-0 top-[1695px]" id="quienes-somos" data-node-id="84:487" data-name="Section - SECTION 3: QUIÉNES SOMOS & COMUNIDAD">
+        <div class="absolute h-[463.75px] left-[622px] overflow-clip right-[32px] top-[40px]" data-node-id="84:488" data-name="Text Content & Mission Pillars">
           <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:Bold'] font-bold h-[45px] justify-center leading-[0] left-0 right-0 text-[#dde2f5] text-[36px] top-[53.5px] tracking-[-0.9px]" data-node-id="84:489">
             <p class="leading-[44px]">Quiénes Somos</p>
           </div>
           <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[82.5px] justify-center leading-[0] left-0 right-0 text-[#e3bdc5] text-[18px] top-[127.25px]" data-node-id="84:490" style="font-variation-settings: 'opsz' 14">
-            <p class="leading-[29.25px] mb-0">La idea de Parcheapp nace de la visión de conectar a la comunidad con los mejores espacios</p>
+            <p class="leading-[29.25px] mb-0">La idea de Órbita nace de la visión de conectar a la comunidad con los mejores espacios</p>
             <p class="leading-[29.25px] mb-0">gastronómicos, musicales y culturales de Santiago de Cali, revalorizando el talento local y</p>
             <p class="leading-[29.25px]">promoviendo una experiencia nocturna segura y transparente.</p>
           </div>
@@ -162,7 +176,7 @@
                   </div>
                 </div>
               </div>
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[26px] justify-center leading-[0] left-[40px] right-[194.4px] text-[#ffb1c6] text-[18px] top-[29px]" data-node-id="84:495">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[26px] justify-center leading-[0] left-[40px] right-[194.4px] text-[#ffb1c6] text-[18px] top-[29px] whitespace-nowrap" data-node-id="84:495">
                 <p class="leading-[26px]">Cultura Local Viva</p>
               </div>
               <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[58px] justify-center leading-[0] left-[16px] right-[16px] text-[#e3bdc5] text-[14px] top-[76px] tracking-[0.14px]" data-node-id="84:496" style="font-variation-settings: 'opsz' 14">
@@ -181,7 +195,7 @@
                   </div>
                 </div>
               </div>
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[26px] justify-center leading-[0] left-[40px] right-[178.9px] text-[#00dbe9] text-[18px] top-[29px]" data-node-id="84:500">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[26px] justify-center leading-[0] left-[40px] right-[178.9px] text-[#00dbe9] text-[18px] top-[29px] whitespace-nowrap" data-node-id="84:500">
                 <p class="leading-[26px]">Seguridad Nocturna</p>
               </div>
               <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[58px] justify-center leading-[0] left-[16px] right-[16px] text-[#e3bdc5] text-[14px] top-[76px] tracking-[0.14px]" data-node-id="84:501" style="font-variation-settings: 'opsz' 14">
@@ -200,7 +214,7 @@
                   </div>
                 </div>
               </div>
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[26px] justify-center leading-[0] left-[40px] right-[197.1px] text-[#ffb95f] text-[18px] top-[29px]" data-node-id="84:505">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[26px] justify-center leading-[0] left-[40px] right-[197.1px] text-[#ffb95f] text-[18px] top-[29px] whitespace-nowrap" data-node-id="84:505">
                 <p class="leading-[26px]">Comunidad Unida</p>
               </div>
               <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[58px] justify-center leading-[0] left-[16px] right-[16px] text-[#e3bdc5] text-[14px] top-[75.84px] tracking-[0.14px]" data-node-id="84:506" style="font-variation-settings: 'opsz' 14">
@@ -247,7 +261,7 @@
               </div>
             </div>
           </div>
-          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Bold'] font-bold h-[14px] justify-center leading-[0] left-[40px] text-[#472a00] text-[11px] top-1/2 tracking-[0.55px] w-[122.469px]" data-node-id="84:520" style="font-variation-settings: 'opsz' 14">
+          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Bold'] font-bold h-[14px] justify-center leading-[0] left-[40px] text-[#472a00] text-[11px] top-1/2 tracking-[0.55px] w-[122.469px] whitespace-nowrap" data-node-id="84:520" style="font-variation-settings: 'opsz' 14">
             <p class="leading-[14px]">Orgullo 100% Caleño</p>
           </div>
         </div>
@@ -266,7 +280,7 @@
               </div>
             </div>
           </div>
-          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[297.14px] text-[#dde2f5] text-[20px] top-[98px]" data-node-id="84:533">
+          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[297.14px] text-[#dde2f5] text-[20px] top-[98px] whitespace-nowrap" data-node-id="84:533">
             <p class="leading-[28px]">Elige tu Vibra</p>
           </div>
           <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[69px] justify-center leading-[0] left-[24px] right-[24px] text-[#e3bdc5] text-[16px] top-[151.5px]" data-node-id="84:534" style="font-variation-settings: 'opsz' 14">
@@ -276,12 +290,12 @@
           </div>
           <div class="absolute h-[22px] left-[24px] right-[24px] top-[208px]" data-node-id="84:535" data-name="Interactive Selector Sample">
             <div class="absolute bg-[#242a38] bottom-0 left-0 rounded-[9999px] top-0 w-[137.67px]" data-node-id="84:536" data-name="Background">
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[8px] text-[#ffb1c6] text-[11px] top-[11px] tracking-[0.55px] w-[122.059px]" data-node-id="84:537" style="font-variation-settings: 'opsz' 14">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[8px] text-[#ffb1c6] text-[11px] top-[11px] tracking-[0.55px] w-[122.059px] whitespace-nowrap" data-node-id="84:537" style="font-variation-settings: 'opsz' 14">
                 <p class="leading-[14px]">#SalsaEnSanAntonio</p>
               </div>
             </div>
             <div class="absolute bg-[#242a38] bottom-0 left-[141.67px] rounded-[9999px] top-0 w-[97.94px]" data-node-id="84:538" data-name="Background">
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[8px] text-[#00dbe9] text-[11px] top-[11px] tracking-[0.55px] w-[82.266px]" data-node-id="84:539" style="font-variation-settings: 'opsz' 14">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[8px] text-[#00dbe9] text-[11px] top-[11px] tracking-[0.55px] w-[82.266px] whitespace-nowrap" data-node-id="84:539" style="font-variation-settings: 'opsz' 14">
                 <p class="leading-[14px]">#RooftopChill</p>
               </div>
             </div>
@@ -300,7 +314,7 @@
               </div>
             </div>
           </div>
-          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[157.79px] text-[#dde2f5] text-[20px] top-[98px]" data-node-id="84:545">
+          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[157.79px] text-[#dde2f5] text-[20px] top-[98px] whitespace-nowrap" data-node-id="84:545">
             <p class="leading-[28px]">Invita a tu Parche con un Link</p>
           </div>
           <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[69px] justify-center leading-[0] left-[24px] right-[24px] text-[#e3bdc5] text-[16px] top-[151.5px]" data-node-id="84:546" style="font-variation-settings: 'opsz' 14">
@@ -311,7 +325,7 @@
           <div class="absolute bg-[#1a1f2d] h-[26px] left-[24px] right-[24px] rounded-[8px] top-[204px]" data-node-id="84:547" data-name="Interactive Link Mockup">
             <div class="-translate-y-1/2 absolute h-[14px] left-[4px] overflow-clip top-1/2 w-[195.53px]" data-node-id="84:548" data-name="Container">
               <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-0 text-[#e3bdc5] text-[11px] top-[7px] tracking-[0.55px] w-[195.882px]" data-node-id="84:549" style="font-variation-settings: 'opsz' 14">
-                <p class="leading-[14px]">parcheapp.co/p/granada-viernes</p>
+                <p class="leading-[14px]">orbita.co/p/granada-viernes</p>
               </div>
             </div>
             <div class="-translate-y-1/2 absolute flex h-[22px] items-center justify-center left-[372.67px] top-1/2 w-[18px]" data-node-id="84:550">
@@ -336,11 +350,11 @@
               </div>
             </div>
           </div>
-          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[130.79px] text-[#dde2f5] text-[20px] top-[98px]" data-node-id="84:557">
+          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[130.79px] text-[#dde2f5] text-[20px] top-[98px] whitespace-nowrap" data-node-id="84:557">
             <p class="leading-[28px]">Vive la Noche y Gana Beneficios</p>
           </div>
           <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[69px] justify-center leading-[0] left-[24px] right-[24px] text-[#e3bdc5] text-[16px] top-[151.5px]" data-node-id="84:558" style="font-variation-settings: 'opsz' 14">
-            <p class="leading-[24px] mb-0">Disfruta sin filas presentando tu Pase Parcheapp</p>
+            <p class="leading-[24px] mb-0">Disfruta sin filas presentando tu Pase Órbita</p>
             <p class="leading-[24px] mb-0">digital, accede a mesas preferenciales y reclama</p>
             <p class="leading-[24px]">tragos de cortesía.</p>
           </div>
@@ -364,7 +378,7 @@
             <p class="leading-[44px]">La tecnología que revoluciona las salidas caleñas</p>
           </div>
           <div class="-translate-y-1/2 absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[45px] justify-center left-0 right-0 text-[#e3bdc5] text-[16px] top-[105.5px]" data-node-id="84:451" style="font-variation-settings: 'opsz' 14">
-            <p class="leading-[24px] mb-0">Olvídate de llegar a sitios cerrados, sin mesa o sin ambiente. Parcheapp transforma la</p>
+            <p class="leading-[24px] mb-0">Olvídate de llegar a sitios cerrados, sin mesa o sin ambiente. Órbita transforma la</p>
             <p class="leading-[24px]">toma de decisiones nocturnas con datos en vivo y beneficios directos.</p>
           </div>
         </div>
@@ -380,7 +394,7 @@
                 </div>
               </div>
             </div>
-            <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[186.73px] text-[#dde2f5] text-[20px] top-[118px]" data-node-id="84:460">
+            <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[186.73px] text-[#dde2f5] text-[20px] top-[118px] whitespace-nowrap" data-node-id="84:460">
               <p class="leading-[28px]">Radar de Parches en Vivo</p>
             </div>
             <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[93px] justify-center leading-[0] left-[24px] right-[24px] text-[#e3bdc5] text-[16px] top-[183.5px]" data-node-id="84:461" style="font-variation-settings: 'opsz' 14">
@@ -399,16 +413,16 @@
               </div>
             </div>
             <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[202.02px] text-[#dde2f5] text-[20px] top-[118px]" data-node-id="84:467">
-              <p class="leading-[28px]">ParcheBot Concierge AI</p>
+              <p class="leading-[28px]">Orbitito Concierge AI</p>
             </div>
             <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[93px] justify-center leading-[0] left-[24px] right-[24px] text-[#e3bdc5] text-[16px] top-[183.5px]" data-node-id="84:468" style="font-variation-settings: 'opsz' 14">
-              <p class="leading-[24px] mb-0">Dile a ParcheBot cuántos son, qué música quieren</p>
+              <p class="leading-[24px] mb-0">Dile a Orbitito cuántos son, qué música quieren</p>
               <p class="leading-[24px] mb-0">bailar y cuánto presupuesto tienen. Rápidamente</p>
               <p class="leading-[24px] mb-0">diseña la ruta perfecta con reservación previa</p>
               <p class="leading-[24px]">garantizada.</p>
             </div>
             <div class="absolute bg-[#080e1b] border border-[rgba(36,42,56,0.4)] border-solid h-[80px] left-[24px] right-[24px] rounded-[12px] top-[256px]" data-node-id="84:469" data-name="Micro Accent Prompt Preview">
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold_Italic'] font-semibold h-[28px] italic justify-center leading-[0] left-[16px] right-[30.44px] text-[#e3bdc5] text-[11px] top-[30px] tracking-[0.55px]" data-node-id="84:470" style="font-variation-settings: 'opsz' 14">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold_Italic'] font-semibold h-[28px] italic justify-center leading-[0] left-[16px] right-[30.44px] text-[#e3bdc5] text-[11px] top-[30px] tracking-[0.55px] whitespace-nowrap" data-node-id="84:470" style="font-variation-settings: 'opsz' 14">
                 <p class="leading-[14px] mb-0">"Somos 6 amigos, queremos salsa clásica y picadas en San</p>
                 <p class="leading-[14px]">Antonio..."</p>
               </div>
@@ -421,13 +435,13 @@
                   </div>
                 </div>
               </div>
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[34.01px] right-[166.11px] text-[#00dbe9] text-[11px] top-[55px] tracking-[0.55px]" data-node-id="84:473" style="font-variation-settings: 'opsz' 14">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[34.01px] right-[166.11px] text-[#00dbe9] text-[11px] top-[55px] tracking-[0.55px] whitespace-nowrap" data-node-id="84:473" style="font-variation-settings: 'opsz' 14">
                 <p class="leading-[14px]">3 opciones personalizadas listas</p>
               </div>
             </div>
           </div>
-          <div class="absolute bg-[#161b29] border border-[rgba(36,42,56,0.5)] border-solid h-[362px] left-[933.33px] right-[0.01px] rounded-[16px] top-0" data-node-id="84:474" data-name="Card 3: Puntos Caleños &amp; Beneficios">
-            <div class="absolute bg-[rgba(255,255,255,0)] inset-[-1px] rounded-[16px] shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1),0px_2px_4px_-2px_rgba(0,0,0,0.1)]" data-node-id="84:475" data-name="Card 3: Puntos Caleños &amp; Beneficios:shadow"></div>
+          <div class="absolute bg-[#161b29] border border-[rgba(36,42,56,0.5)] border-solid h-[362px] left-[933.33px] right-[0.01px] rounded-[16px] top-0" data-node-id="84:474" data-name="Card 3: Puntos Caleños & Beneficios">
+            <div class="absolute bg-[rgba(255,255,255,0)] inset-[-1px] rounded-[16px] shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1),0px_2px_4px_-2px_rgba(0,0,0,0.1)]" data-node-id="84:475" data-name="Card 3: Puntos Caleños & Beneficios:shadow"></div>
             <div class="absolute bg-[rgba(238,152,0,0.2)] left-[24px] rounded-[16px] size-[56px] top-[24px]" data-node-id="84:476" data-name="Overlay">
               <div class="-translate-x-1/2 -translate-y-1/2 absolute flex h-[38px] items-center justify-center left-1/2 top-1/2 w-[32px]" data-node-id="84:477">
                 <div class="-scale-y-100 flex-none">
@@ -437,15 +451,15 @@
                 </div>
               </div>
             </div>
-            <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[164.78px] text-[#dde2f5] text-[20px] top-[118px]" data-node-id="84:479">
-              <p class="leading-[28px]">Beneficios &amp; Puntos Caleños</p>
+            <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[28px] justify-center leading-[0] left-[24px] right-[164.78px] text-[#dde2f5] text-[20px] top-[118px] whitespace-nowrap" data-node-id="84:479">
+              <p class="leading-[28px]">Beneficios & Puntos Caleños</p>
             </div>
             <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[93px] justify-center leading-[0] left-[24px] right-[24px] text-[#e3bdc5] text-[16px] top-[183.5px]" data-node-id="84:480" style="font-variation-settings: 'opsz' 14">
               <p class="leading-[24px] mb-0">Haz check-in con tu parche al llegar a cada</p>
               <p class="mb-0">
                 <span class="leading-[24px]">establecimiento. Acumula </span>
                 <span class="[word-break:break-word] font-['DM_Sans:Bold'] font-bold leading-[24px] text-[#dde2f5]" style="font-variation-settings: 'opsz' 14">
-                  Puntos Parche
+                  Puntos Órbita
                 </span>
                 <span class="leading-[24px]"> y</span>
               </p>
@@ -460,7 +474,7 @@
                   </div>
                 </div>
               </div>
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Bold'] font-bold h-[14px] justify-center leading-[0] left-[38px] text-[#ffb95f] text-[11px] top-1/2 tracking-[0.55px] w-[151.617px]" data-node-id="84:484" style="font-variation-settings: 'opsz' 14">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Bold'] font-bold h-[14px] justify-center leading-[0] left-[38px] text-[#ffb95f] text-[11px] top-1/2 tracking-[0.55px] w-[151.617px] whitespace-nowrap" data-node-id="84:484" style="font-variation-settings: 'opsz' 14">
                 <p class="leading-[14px]">1,250 Puntos Acumulados</p>
               </div>
               <div class="-translate-y-1/2 absolute bg-[#ff4991] h-[18px] left-[284.26px] rounded-[4px] top-1/2 w-[90.39px]" data-node-id="84:485" data-name="Background">
@@ -475,10 +489,10 @@
       <div class="absolute bg-[#080e1b] h-[541px] left-0 overflow-clip right-0 top-[81px]" data-node-id="84:663" data-name="Section - SECTION 1: HERO">
         <div class="absolute bg-[rgba(255,73,145,0.15)] blur-[140px] h-[500px] left-1/4 right-[40.28%] rounded-[9999px] top-[-96px]" data-node-id="84:664" data-name="Resplandores ambientales controlados"></div>
         <div class="absolute bg-[rgba(0,160,170,0.1)] blur-[130px] bottom-[-3.57%] right-[40px] rounded-[9999px] top-[33.33%] w-[420px]" data-node-id="84:665" data-name="Overlay+Blur"></div>
-        <div class="absolute h-[424.25px] left-[32px] right-[615.34px] top-[58.88px]" data-node-id="84:666" data-name="Left Column: Copy &amp; Official Store Badges">
-          <div class="absolute h-[146px] left-0 top-0 w-[792.66px]" data-node-id="84:667" data-name="Título &amp; Subtítulo">
+        <div class="absolute h-[424.25px] left-[32px] right-[615.34px] top-[58.88px]" data-node-id="84:666" data-name="Left Column: Copy & Official Store Badges">
+          <div class="absolute h-[146px] left-0 top-0 w-[792.66px]" data-node-id="84:667" data-name="Título & Subtítulo">
             <div class="absolute h-[112px] left-0 right-0 top-[34px]" data-node-id="84:668" data-name="Heading 1">
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:Bold'] font-bold h-[60px] justify-center leading-[0] left-0 text-[#dde2f5] text-[48px] top-[28px] tracking-[-1.2px] w-[675.413px]" data-node-id="84:669">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:Bold'] font-bold h-[60px] justify-center leading-[0] left-0 text-[#dde2f5] text-[48px] top-[28px] tracking-[-1.2px] w-[675.413px] whitespace-nowrap" data-node-id="84:669">
                 <p class="leading-[56px]">Tu guía inteligente para armar el</p>
               </div>
               <div class="absolute drop-shadow-[0px_0px_24px_rgba(255,73,145,0.4)] h-[60px] left-0 top-[54px] w-[337.2px]" data-node-id="84:670" data-name="Shadow">
@@ -488,16 +502,11 @@
               </div>
             </div>
           </div>
-          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[108px] justify-center leading-[0] left-[0.42px] text-[#e3bdc5] text-[18px] top-[219.71px] w-[575.68px]" data-node-id="84:674" style="font-variation-settings: 'opsz' 14">
+          <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[108px] justify-center leading-[0] left-[0.42px] text-[#e3bdc5] text-[18px] top-[219.71px] w-[575.68px] whitespace-nowrap" data-node-id="84:674" style="font-variation-settings: 'opsz' 14">
             <p class="leading-[28px] mb-0">La app caleña que conecta parches de amigos con los mejores bares</p>
             <p class="leading-[28px] mb-0">de salsa, rooftops panorámicos, gastrobares de autor y eventos en</p>
             <p class="leading-[28px] mb-0">vivo con mapa en tiempo real y nuestro asistente exclusivo</p>
-            <p>
-              <span class="[word-break:break-word] font-['DM_Sans:SemiBold'] font-semibold leading-[28px] text-[#dde2f5]" style="font-variation-settings: 'opsz' 14">
-                ParcheBot AI
-              </span>
-              <span class="leading-[28px]">.</span>
-            </p>
+            <p class="leading-[28px]">Orbitito.</p>
           </div>
           <div class="absolute h-[66px] left-0 top-[293.12px] w-[181px]" data-node-id="84:675" data-name="Botones e insignias oficiales de descarga de tiendas">
             <div class="-translate-y-1/2 absolute bg-[#242a38] border border-[rgba(90,63,70,0.4)] border-solid h-[62.25px] left-[0.38px] rounded-[12px] top-[calc(50%+1.71px)] w-[180.2px]" data-node-id="84:682" data-name="Link - Google Play Official Badge Style">
@@ -505,7 +514,7 @@
               <div class="-translate-y-1/2 absolute left-[20px] size-[28px] top-1/2" data-node-id="84:684" data-name="SVG">
                 <img alt="" class="absolute block inset-0 max-w-none size-full" src="/assets/figma/imgSvg.svg" />
               </div>
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[13.75px] justify-center leading-[0] left-[60px] text-[#e3bdc5] text-[11px] top-[calc(50%-11.25px)] tracking-[0.55px] uppercase w-[84.42px]" data-node-id="84:689" style="font-variation-settings: 'opsz' 14">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:Regular'] font-normal h-[13.75px] justify-center leading-[0] left-[60px] text-[#e3bdc5] text-[11px] top-[calc(50%-11.25px)] tracking-[0.55px] uppercase w-[84.42px] whitespace-nowrap" data-node-id="84:689" style="font-variation-settings: 'opsz' 14">
                 <p class="leading-[13.75px]">Disponible en</p>
               </div>
               <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[22.5px] justify-center leading-[0] left-[60px] text-[#dde2f5] text-[18px] top-[calc(50%+6.88px)] w-[98.552px]" data-node-id="84:690">
@@ -527,13 +536,13 @@
                 </div>
               </div>
               <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[16px] justify-center leading-[0] left-[44px] text-[#dde2f5] text-[12px] top-[calc(50%-7px)] tracking-[0.36px] w-[79.051px]" data-node-id="84:697" style="font-variation-settings: 'opsz' 14">
-                <p class="leading-[16px]">ParcheBot AI</p>
+                <p class="leading-[16px]">Orbitito AI</p>
               </div>
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[44px] text-[#e3bdc5] text-[11px] top-[calc(50%+8px)] tracking-[0.55px] w-[345.164px]" data-node-id="84:698" style="font-variation-settings: 'opsz' 14">
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[44px] text-[#e3bdc5] text-[11px] top-[calc(50%+8px)] tracking-[0.55px] w-[345.164px] whitespace-nowrap" data-node-id="84:698" style="font-variation-settings: 'opsz' 14">
                 <p class="leading-[14px]">"Hay mesa libre en Granada y salsa en vivo en San Antonio"</p>
               </div>
               <div class="-translate-y-1/2 absolute bg-[rgba(238,152,0,0.2)] h-[22px] left-[463.86px] rounded-[4px] top-1/2 w-[57.47px]" data-node-id="84:699" data-name="Overlay">
-                <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[8px] text-[#ffb95f] text-[11px] top-[11px] tracking-[0.55px] w-[41.796px]" data-node-id="84:700" style="font-variation-settings: 'opsz' 14">
+                <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[8px] text-[#ffb95f] text-[11px] top-[11px] tracking-[0.55px] w-[41.796px] whitespace-nowrap" data-node-id="84:700" style="font-variation-settings: 'opsz' 14">
                   <p class="leading-[14px]">En vivo</p>
                 </div>
               </div>
@@ -544,7 +553,7 @@
               </div>
               <div class="absolute backdrop-blur-[12px] bg-[rgba(8,14,27,0.8)] border border-[rgba(255,255,255,0.1)] border-solid h-[24px] left-[16px] rounded-[9999px] top-[16px] w-[219.13px]" data-node-id="84:703" data-name="Glass Map Filter Chip Overlay">
                 <div class="-translate-y-1/2 absolute bg-[#ff4991] left-[16px] rounded-[9999px] size-[10px] top-1/2" data-node-id="84:704" data-name="Background"></div>
-                <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[30px] text-[#dde2f5] text-[11px] top-1/2 tracking-[0.55px] w-[171.463px]" data-node-id="84:705" style="font-variation-settings: 'opsz' 14">
+                <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[30px] text-[#dde2f5] text-[11px] top-1/2 tracking-[0.55px] w-[171.463px] whitespace-nowrap" data-node-id="84:705" style="font-variation-settings: 'opsz' 14">
                   <p class="leading-[14px]">Radar Activo: 84 parches hoy</p>
                 </div>
               </div>
@@ -566,10 +575,10 @@
                 </div>
               </div>
             </div>
-            <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[219.95px] right-[15.69px] text-[#ffb95f] text-[11px] top-[25px] tracking-[0.55px]" data-node-id="84:712" style="font-variation-settings: 'opsz' 14">
+            <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[219.95px] right-[15.69px] text-[#ffb95f] text-[11px] top-[25px] tracking-[0.55px] whitespace-nowrap" data-node-id="84:712" style="font-variation-settings: 'opsz' 14">
               <p class="leading-[14px]">4.9</p>
             </div>
-            <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:Bold'] font-bold h-[26px] justify-center leading-[0] left-[16px] right-[95.55px] text-[#dde2f5] text-[18px] top-[51px]" data-node-id="84:713">
+            <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:Bold'] font-bold h-[26px] justify-center leading-[0] left-[16px] right-[95.55px] text-[#dde2f5] text-[18px] top-[51px] whitespace-nowrap" data-node-id="84:713">
               <p class="leading-[26px]">La Topa Tolondra</p>
             </div>
             <div class="absolute flex h-[15.989px] items-center justify-center left-[16px] right-[223.99px] top-[67.01px]" data-node-id="84:714" style="container-type: size">
@@ -588,8 +597,8 @@
           <div class="absolute backdrop-blur-[12px] bg-[rgba(47,53,67,0.95)] border border-[rgba(255,255,255,0.1)] border-solid bottom-[-27px] h-[126px] overflow-clip right-[-15.67px] rounded-[16px] w-[256px]" data-node-id="84:717" data-name="Floating Card 2: Granada Rooftops">
             <div class="absolute bg-[rgba(255,255,255,0)] bottom-[-1px] right-[-3px] rounded-[16px] shadow-[0px_25px_50px_-12px_rgba(0,0,0,0.25)] top-[-1px] w-[256px]" data-node-id="84:718" data-name="Floating Card 2: Granada Rooftops:shadow"></div>
             <div class="absolute bg-[rgba(0,160,170,0.25)] h-[18px] left-[16px] right-[120.5px] rounded-[9999px] top-[16px]" data-node-id="84:719" data-name="Overlay">
-              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[8px] text-[#00dbe9] text-[11px] top-[9px] tracking-[0.55px] w-[101.857px]" data-node-id="84:720" style="font-variation-settings: 'opsz' 14">
-                <p class="leading-[14px]">Rooftop &amp; Gastro</p>
+              <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[8px] text-[#00dbe9] text-[11px] top-[9px] tracking-[0.55px] w-[101.857px] whitespace-nowrap" data-node-id="84:720" style="font-variation-settings: 'opsz' 14">
+                <p class="leading-[14px]">Rooftop & Gastro</p>
               </div>
             </div>
             <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:Bold'] font-bold h-[26px] justify-center leading-[0] left-[16px] right-[51.93px] text-[#dde2f5] text-[18px] top-[51px]" data-node-id="84:722">
@@ -604,11 +613,11 @@
                 </div>
               </div>
             </div>
-            <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[34.02px] right-[53.35px] text-[#e3bdc5] text-[11px] top-[75px] tracking-[0.55px]" data-node-id="84:725" style="font-variation-settings: 'opsz' 14">
+            <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[34.02px] right-[53.35px] text-[#e3bdc5] text-[11px] top-[75px] tracking-[0.55px] whitespace-nowrap" data-node-id="84:725" style="font-variation-settings: 'opsz' 14">
               <p class="leading-[14px]">Música House + Salsa Fusión</p>
             </div>
             <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[14px] justify-center leading-[0] left-[16px] right-[87.04px] text-[#ffb1c6] text-[11px] top-[99px] tracking-[0.55px]" data-node-id="84:726" style="font-variation-settings: 'opsz' 14">
-              <p class="leading-[14px]">2x1 Cóctel con Parcheapp</p>
+              <p class="leading-[14px]">2x1 Cóctel con Órbita</p>
             </div>
             <div class="absolute flex h-[22px] items-center justify-center left-[220px] right-[16px] top-[88px]" data-node-id="84:727" style="container-type: size">
               <div class="-rotate-180 -scale-x-100 flex-none h-[100cqh] w-[100cqw]">
@@ -626,8 +635,8 @@
       <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Outfit:SemiBold'] font-semibold h-[20px] justify-center leading-[0] left-[603px] text-[#ffb95f] text-[24px] top-[736px] tracking-[0.55px] uppercase w-[235px]" data-node-id="127:13">
         <p class="leading-[14px]">¿Que Ofrecemos?</p>
       </div>
-      <div class="absolute backdrop-blur-[24px] bg-[rgba(8,14,27,0.85)] border-[rgba(36,42,56,0.4)] border-b border-solid h-[81px] left-0 right-0 top-0" data-node-id="84:729" data-name="Header - HEADER">
-        <div class="absolute bg-[#242a38] border border-[rgba(90,63,70,0.3)] border-solid h-[38px] left-[1291px] right-[35px] rounded-[8px] top-[22px]" data-node-id="84:734" data-name="CTA único a la derecha → Link">
+      <div class="absolute backdrop-blur-[24px] bg-[rgba(8,14,27,0.85)] border-[rgba(36,42,56,0.4)] border-b border-solid h-[81px] left-0 right-0 top-0 landing-header" data-node-id="84:729" data-name="Header - HEADER">
+        <a href="{{ route('mapa') }}" class="cta-press landing-header-cta absolute overflow-hidden bg-[#242a38] border border-[rgba(90,63,70,0.3)] border-solid h-[38px] left-[1291px] right-[35px] rounded-[8px] top-[22px]" data-node-id="84:734" data-name="CTA único a la derecha → Link">
           <div class="-translate-x-1/2 -translate-y-1/2 absolute flex h-[22px] items-center justify-center left-[calc(50%-32px)] top-1/2 w-[18px]" data-node-id="84:735">
             <div class="-scale-y-100 flex-none">
               <div class="h-[22px] relative w-[18px]" data-name="Icon">
@@ -640,11 +649,11 @@
           <div class="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['DM_Sans:SemiBold'] font-semibold h-[20px] justify-center leading-[0] left-[calc(50%-23px)] text-[#dde2f5] text-[14px] top-1/2 tracking-[0.28px] w-[71px]" data-node-id="84:737" style="font-variation-settings: 'opsz' 14">
             <p class="leading-[20px]">Ver Mapa</p>
           </div>
-        </div>
-        <div class="absolute h-[48px] left-[102px] top-[15px] w-[241px]" data-node-id="120:3" data-name="Proyecto nuevo (3) 1">
+        </a>
+        <div class="absolute h-[48px] left-[102px] top-[15px] w-[241px] landing-header-logo" data-node-id="120:3" data-name="Proyecto nuevo (3) 1">
           <img alt="" class="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/assets/figma/imgProyectoNuevo31.png" />
         </div>
-        <div class="-translate-x-1/2 [word-break:break-word] absolute font-['Outfit:Bold'] font-bold h-[36px] leading-[0] left-[calc(50%-30px)] text-[#ff4991] text-[20px] top-[21px] tracking-[-1.2px] w-[502px]" data-node-id="84:730" data-name="Navegación con anclas internas">
+        <div class="-translate-x-1/2 [word-break:break-word] absolute font-['Outfit:Bold'] font-bold h-[36px] leading-[0] left-[calc(50%-30px)] text-[#ff4991] text-[20px] top-[21px] tracking-[-1.2px] w-[502px] landing-header-nav" data-node-id="84:730" data-name="Navegación con anclas internas">
           <div class="-translate-y-1/2 absolute flex flex-col h-[22px] justify-center left-[203px] top-[18px] w-[143px] nav-link" data-scroll="quienes-somos" role="button" tabindex="0" data-node-id="120:5">
             <p class="leading-[56px]">¿Quiénes somos?</p>
           </div>
@@ -655,12 +664,14 @@
             <p class="leading-[56px]">Descargas</p>
           </div>
         </div>
-        <div class="absolute h-[64px] left-[28px] top-[9px] w-[55px]" data-node-id="119:82" data-name="Proyecto nuevo (2) 1 1">
-          <img alt="" class="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/assets/figma/imgProyectoNuevo211.png" />
+        <div class="absolute h-[92px] left-[18px] top-[-6px] w-[92px] landing-header-mascot" data-node-id="362:41" data-name="Proyecto nuevo (23) 2">
+          <img alt="" class="absolute inset-0 h-full w-full object-contain pointer-events-none" src="/assets/figma/landing-astronauta.svg" />
         </div>
       </div>
-    </div>        </div>
     </div>
+        </div>
+    </div>
+
     <script>
         (function () {
             var viewport = document.querySelector('.figma-viewport');
@@ -669,14 +680,28 @@
             var DESIGN_HEIGHT = 3328;
 
             function fit() {
-                var scale = Math.min(window.innerWidth / DESIGN_WIDTH, 1);
+                var vw = (window.visualViewport && window.visualViewport.width) || document.documentElement.clientWidth || window.innerWidth;
+                var scale = Math.min(vw / DESIGN_WIDTH, 1);
+                var isMobile = vw <= 900;
+                var offsetTop = isMobile ? 81 : 0; // hide duplicated canvas header on mobile
                 scaleBox.style.transform = 'scale(' + scale + ')';
-                scaleBox.style.width = (DESIGN_WIDTH * scale) + 'px';
-                viewport.style.height = (DESIGN_HEIGHT * scale) + 'px';
+                scaleBox.style.transformOrigin = 'top left';
+                scaleBox.style.width = DESIGN_WIDTH + 'px';
+                scaleBox.style.height = DESIGN_HEIGHT + 'px';
+                scaleBox.style.margin = scale < 1 ? '0' : '0 auto';
+                scaleBox.style.marginTop = (-offsetTop * scale) + 'px';
+                viewport.style.height = ((DESIGN_HEIGHT - offsetTop) * scale) + 'px';
+                viewport.style.width = '100%';
+                viewport.style.overflow = 'hidden';
+                document.documentElement.style.overflowX = 'hidden';
+                document.body.style.overflowX = 'hidden';
             }
 
             fit();
             window.addEventListener('resize', fit);
+            window.addEventListener('orientationchange', function () { setTimeout(fit, 60); });
+            window.addEventListener('load', fit);
+            if (window.visualViewport) window.visualViewport.addEventListener('resize', fit);
 
             // Internal anchors: animated scroll to the section, compensating for the scaled canvas.
             var scrollFrame = null;
@@ -724,7 +749,10 @@
                 var top = rect.top - canvas.getBoundingClientRect().top;
 
                 // Center the section in the viewport instead of pinning it to the top.
-                var y = top + rect.height / 2 - window.innerHeight / 2;
+                var mobileTop = document.querySelector('.landing-mobile-top');
+                var stickyOffset = (mobileTop && window.innerWidth <= 900) ? mobileTop.offsetHeight : 0;
+                var visibleHeight = window.innerHeight - stickyOffset;
+                var y = top + rect.height / 2 - visibleHeight / 2 - stickyOffset;
                 var maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
                 y = Math.min(Math.max(y, 0), maxY);
 

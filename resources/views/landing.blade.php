@@ -104,7 +104,7 @@
             </div>
             <div class="content-stretch flex flex-col items-start pb-[2px] pt-[3px] relative shrink-0 w-full nav-link" data-scroll="descargas" role="button" tabindex="0" data-node-id="136:161" data-name="Item">
               <div class="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#8b949e] text-[14.1px] w-full" data-node-id="136:162">
-                <p class="leading-[normal]">Descargas (iOS & Android)</p>
+                <p class="leading-[normal]">Descargas (Android)</p>
               </div>
             </div>
             <a href="{{ route('mapa') }}" class="content-stretch flex flex-col items-start pb-[2px] pt-[3px] relative shrink-0 w-full nav-link" data-node-id="136:163" data-name="Item">
